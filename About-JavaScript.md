@@ -1,0 +1,3 @@
+Welcome to the karjac14.github.io wiki!
+
+Lets put somthing hre about JavaScript along the way...
