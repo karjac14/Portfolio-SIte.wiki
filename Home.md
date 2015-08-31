@@ -1,7 +1,4 @@
 # TIY-Assignments
-Welcome to my Wiki! Feel free to edit or dispute me! 
-
-# Lets Add things about Javascript here!
 
 ##  Basic Literal Types types in Javascript:
 
@@ -24,3 +21,17 @@ Welcome to my Wiki! Feel free to edit or dispute me!
 
       _Example:  `var myColor = "green";` the operator myColor is assigned to have a string value of "green"
                  `var myFavNum = "5";` the operator myFavNum is assigned to have a number value of 5
+
+##  Basic Operators in Javascript:
+
+* **Unidentified** - ... 
+
+      _Example: 
+
+* **NaN** - ... 
+
+      _Example: 
+
+* **Infinity** - ... 
+
+      _Example: 
