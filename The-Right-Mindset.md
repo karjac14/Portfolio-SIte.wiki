@@ -1,6 +1,8 @@
-Its all in the mind... 
+# Its all in the mind... 
 
-Work out to get real results.
+Work out to get real results dont depend on genes, age or situation. 
+
+To be continued...
 
 
 
